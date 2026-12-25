@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "product": "prompt-genius",
+  "display_name": "Prompt Genius",
+  "version": "v3.7.0-rc.3",
+  "version_code": 3007000003,
+  "candidate_id": "prompt-genius-release-feed-test-01",
+  "distribution_status": "test_only",
+  "installation_url": null,
+  "compatibility": {
+    "minimum_version": "v3.6.0",
+    "minimum_version_code": 3006000999,
+    "maximum_version": null,
+    "maximum_version_code": null
+  },
+  "release_highlights": [
+    "Public metadata-feed connectivity test only.",
+    "No Prompt Genius Shortcut is available to install."
+  ]
+}
