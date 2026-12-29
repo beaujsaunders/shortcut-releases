@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product": "prompt-genius",
+  "display_name": "Prompt Genius",
+  "version": "v3.7.0",
+  "version_code": 3007000007,
+  "candidate_id": "prompt-genius-v3.7.0-final-issue-223-candidate-07",
+  "distribution_status": "published",
+  "installation_url": "https://www.icloud.com/shortcuts/1441dad4f3da4450b94c18d1d8c07adb",
+  "compatibility": {
+    "minimum_version": "v3.6.0",
+    "minimum_version_code": 3006000999,
+    "maximum_version": null,
+    "maximum_version_code": null
+  },
+  "release_highlights": [
+    "Manual update checks offer Install, Later, and Skip choices.",
+    "Install opens Apple's iCloud Shortcut share page for review and never replaces an installed copy.",
+    "Saved prompts, execution preferences, rollback copies, and private BYOK configuration remain user controlled."
+  ]
+}
