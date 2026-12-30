@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "product": "prompt-genius",
-  "display_name": "Prompt Genius",
-  "version": "v3.7.0",
-  "version_code": 3007000007,
-  "candidate_id": "prompt-genius-v3.7.0-final-issue-223-candidate-07",
+  "display_name": "Prompt-Genius",
+  "version": "v3.7.1",
+  "version_code": 3007010002,
+  "candidate_id": "prompt-genius-v3.7.1-final-issue-223-candidate-09",
   "distribution_status": "published",
-  "installation_url": "https://www.icloud.com/shortcuts/ec03cbf16c9a47c480dcb1ad7feca10c",
+  "installation_url": "https://www.icloud.com/shortcuts/559135a8cd5a4ec481a2dd545f760467",
   "compatibility": {
     "minimum_version": "v3.6.0",
     "minimum_version_code": 3006000999,
